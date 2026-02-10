@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "kumo-rfm-mcp"
+name = "iflow-mcp_kumo-ai-kumo-rfm-mcp"
 dynamic = ["version"]
 description = "Model Context Protocol server for KumoRFM"
 readme = "README.md"
